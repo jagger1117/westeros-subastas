@@ -2,10 +2,13 @@ import { useState } from 'react'
 import AuctionCard from '../components/auctionCard'
 import { subastas, casas, tiposReliquias } from '../data/mockData'
 import './Catalog.css'
+import { useLocation } from "react-router-dom";
 
 function Catalog() {
+  const location = useLocation();
+  const casaInicial = location.state?.casa || "todas";
   const [filtros, setFiltros] = useState({
-    casa: 'todas',
+    casa: casaInicial,
     tipo: 'todos',
     busqueda: ''
   })
