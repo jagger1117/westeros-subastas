@@ -36,7 +36,7 @@ function Home() {
               <p className="house-description">
                 Pieles gruesas, espadas de hielo y acero valiriano forjado en las tierras del eterno invierno.
               </p>
-              <button className="btn-house">Ver Reliquias</button>
+              <button className="btn-house" onClick={() => navigate("/catalog", { state: { casa: "stark" } })} >Ver Reliquias</button>
             </div>
 
             {/* Casa Martell */}
@@ -47,7 +47,7 @@ function Home() {
               <p className="house-description">
                 Vinos exóticos, especias raras y venenos misteriosos del desierto ardiente de Dorne.
               </p>
-              <button className="btn-house">Ver Reliquias</button>
+              <button className="btn-house" onClick={() => navigate("/catalog", { state: { casa: "martell" } })} >Ver Reliquias</button>
             </div>
 
             {/* Casa Lannister */}
@@ -58,7 +58,7 @@ function Home() {
               <p className="house-description">
                 Joyas refinadas, oro puro y armas ceremoniales de las familias más ricas de Poniente.
               </p>
-              <button className="btn-house">Ver Reliquias</button>
+              <button className="btn-house" onClick={() => navigate("/catalog", { state: { casa: "lannister" } })} >Ver Reliquias</button>
             </div>
 
             {/* Casa Greyjoy */}
@@ -69,7 +69,7 @@ function Home() {
               <p className="house-description">
                 Tesoros saqueados de las travesías marítimas y acero brutal de los hijos del mar.
               </p>
-              <button className="btn-house">Ver Reliquias</button>
+              <button className="btn-house" onClick={() => navigate("/catalog", { state: { casa: "greyjoy" } })} >Ver Reliquias</button>
             </div>
           </div>
         </div>

@@ -37,17 +37,23 @@
   list-style: none;
 }
 
-.navbar-links a {
-  color: var(--text-primary);
-  font-weight: 500;
-  padding: var(--spacing-xs) var(--spacing-sm);
-  border-radius: var(--radius-sm);
-  transition: all var(--transition-fast);
+.navbar-links a,
+.navbar-links button {
+  background: none;  
+  border: none;
+  color: inherit;
+  font: inherit;
+  cursor: pointer;
+  padding: 0;
+  margin: 0 10px;
+  text-decoration: none;
 }
 
-.navbar-links a:hover {
+
+.navbar-links button:hover {
+   
   color: var(--accent-gold);
-  background-color: rgba(212, 175, 55, 0.1);
+  
 }
 
 /* Botones de Acción */
